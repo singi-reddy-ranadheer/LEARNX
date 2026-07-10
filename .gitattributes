@@ -1,0 +1,16 @@
+# GitHub Linguist - language detection overrides
+
+# Java Spring Boot backend - mark as vendored so TypeScript shows as primary language
+src/** linguist-vendored=true
+
+# Documentation
+docs/** linguist-documentation=true
+*.md linguist-documentation=true
+
+# Config and build scripts
+*.ps1 linguist-vendored=true
+*.bat linguist-vendored=true
+*.sh linguist-vendored=true
+pom.xml linguist-vendored=true
+Dockerfile linguist-vendored=true
+docker-compose.yml linguist-vendored=true
