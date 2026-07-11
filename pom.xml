@@ -14,7 +14,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <jackson.version>2.17.2</jackson.version>
         <langchain4j.version>1.12.2</langchain4j.version>
-        <mockito.version>5.17.0</mockito.version>
+        <mockito.version>5.23.0</mockito.version>
         <bytebuddy.version>1.17.6</bytebuddy.version>
     </properties>
 
