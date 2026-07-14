@@ -12,7 +12,7 @@
     <properties>
         <maven.compiler.release>17</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <jackson.version>2.17.2</jackson.version>
+        <jackson.version>2.18.9</jackson.version>
         <langchain4j.version>1.12.2</langchain4j.version>
         <mockito.version>5.17.0</mockito.version>
         <bytebuddy.version>1.17.6</bytebuddy.version>
@@ -41,7 +41,7 @@
             <groupId>org.postgresql</groupId>
             <artifactId>postgresql</artifactId>
             <scope>runtime</scope>
-            <version>42.7.3</version>
+            <version>42.7.11</version>
         </dependency>
 
         <dependency>
